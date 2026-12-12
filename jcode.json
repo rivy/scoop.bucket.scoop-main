@@ -1,16 +1,16 @@
 {
-    "version": "1.5.0",
+    "version": "1.6.1",
     "description": "Coding Agent Harness.",
     "homepage": "https://jcode.sh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v1.5.0/jcode-windows-x86_64.tar.gz",
-            "hash": "a59b57805fe81ed37a0cb366b2c9b885d6617a1464ca95df2ebcb07cc5c0128d"
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.6.1/jcode-windows-x86_64.tar.gz",
+            "hash": "dd0c1ad80df4d51a392e564a59fef0e60582049f9ee2810fc138ffcb0596f869"
         },
         "arm64": {
-            "url": "https://github.com/1jehuang/jcode/releases/download/v1.5.0/jcode-windows-aarch64.tar.gz",
-            "hash": "2e01c0422e3fefbb1bc890292615bde5b74b300b39fbe6107bf714f5af55d85e"
+            "url": "https://github.com/1jehuang/jcode/releases/download/v1.6.1/jcode-windows-aarch64.tar.gz",
+            "hash": "d3fa9921b9dc217b293920be3cee9003d7f8649440d927d23ecb4d1a2b17f193"
         }
     },
     "pre_install": "Get-ChildItem -Path \"$dir\\jcode-windows-*.exe\" | Select-Object -First 1 | Rename-Item -NewName 'jcode.exe'",

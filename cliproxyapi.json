@@ -1,5 +1,5 @@
 {
-    "version": "8.1.20",
+    "version": "8.1.22",
     "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service.",
     "homepage": "https://help.router-for.me",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_windows_amd64.zip",
-            "hash": "7598b923f7abb59ea58fc5a266901ca1eccdb183d14c4a2d86ee270bb717d359"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.22/CLIProxyAPI_8.1.22_windows_amd64.zip",
+            "hash": "6aff1bea2e0d8592b43daf0549ba276d31a34710ffa9a7fd5db684f83fd2371b"
         },
         "arm64": {
-            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_windows_aarch64.zip",
-            "hash": "55aad9e557c962d32b5c686412292794a7856cd8dbd313054afb95a8570bed1d"
+            "url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.22/CLIProxyAPI_8.1.22_windows_aarch64.zip",
+            "hash": "2e01602de493e18f50bede9426701d8602a43a6d013db23ba306b0f53eeef43d"
         }
     },
     "pre_install": [
