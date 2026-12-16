@@ -1,12 +1,12 @@
 {
-    "version": "2.100.25",
+    "version": "2.100.27",
     "description": "Universal provider proxy for OpenAI Codex and Claude Code",
     "homepage": "https://opencodex.me",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lidge-jun/opencodex/releases/download/v2.100.25/ocx-2.100.25-bun-windows-x64.zip",
-            "hash": "4035433d58c336003f0b125893be2a9dc3559d27444460b2c95c88e931453764"
+            "url": "https://github.com/lidge-jun/opencodex/releases/download/v2.100.27/ocx-2.100.27-bun-windows-x64.zip",
+            "hash": "f06aa2ec57eba4c119d8b6bf989a5319464e7a3cd121630a14f1f9e22bae4fe2"
         }
     },
     "bin": [
