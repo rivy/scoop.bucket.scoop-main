@@ -1,17 +1,17 @@
 {
-    "version": "0.29.34",
+    "version": "0.29.37",
     "description": "Annotate plans, specs, markdown, HTML, and other interactive artifacts. Review diffs and PRs. Send feedback to your agent.",
     "homepage": "https://plannotator.ai",
     "license": "Apache-2.0|MIT",
     "notes": "See https://docs.plannotator.ai/open-source/start/installation#finish-your-agent-setup to finish the step for your agent.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.34/plannotator-win32-x64.exe#/plannotator.exe",
-            "hash": "a5e78e89119b27fc06483757b8e4666f650b1ed50b34a1a715bca4cb6fa19c91"
+            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.37/plannotator-win32-x64.exe#/plannotator.exe",
+            "hash": "4f0f96c503a52ee703bea5f1fde4b6dc3ee0b623aa4308d9188e0a0d93c643ab"
         },
         "arm64": {
-            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.34/plannotator-win32-arm64.exe#/plannotator.exe",
-            "hash": "cd186b5f17d489fe33783e72a96731928777dff9ff64cf9bd41d79477bd3b3d4"
+            "url": "https://github.com/backnotprop/plannotator/releases/download/v0.29.37/plannotator-win32-arm64.exe#/plannotator.exe",
+            "hash": "2dca63bc029dc73f7e660f4859b82f2f92ac4625fa1c7fa3c0be7143ec368980"
         }
     },
     "bin": "plannotator.exe",
