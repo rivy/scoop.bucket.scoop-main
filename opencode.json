@@ -1,5 +1,5 @@
 {
-    "version": "2.5.1",
+    "version": "2.6.3",
     "description": "The open source AI coding agent",
     "homepage": "https://opencode.ai",
     "license": "MIT",
@@ -10,15 +10,14 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.5.1.tgz",
-            "hash": "sha512:6ae83f266006a432091c1c7f788b4363bae580fe99566c4c255f96d299fb63b1da9bab074e1256adc2e7a4a0f50fd53a74ab7f5de12c43e7877867b8e902f3f9"
+            "url": "https://opencode.ai/files/bin/2.6.3/opencode-windows-x64.zip",
+            "hash": "c131940013ec691f4da1f52442ea946a82477e48bf173cf9ac1f524718d09cb1"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-2.5.1.tgz",
-            "hash": "sha512:8d90f1b32461b8131712dea3de391e89505ea84addfc3428602876a83ae46fba9f9927546e7441e980b2a028c0cb3b283d80e8782c4bb174ec0a36a41178bc78"
+            "url": "https://opencode.ai/files/bin/2.6.3/opencode-windows-arm64.zip",
+            "hash": "957545156acc7a8c31c2d29bbad2be52d20a711f60d8b4f2b5a1c52b3a9b6f62"
         }
     },
-    "extract_dir": "package\\bin",
     "bin": [
         "opencode.exe",
         [
@@ -27,25 +26,21 @@
         ]
     ],
     "checkver": {
-        "url": "https://registry.npmjs.org/@opencode/cli/latest",
+        "url": "https://opencode.ai/update/api/latest/cli/opencode",
         "jsonpath": "$.version"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-$version.tgz",
-                "hash": {
-                    "url": "https://registry.npmjs.org/@opencode/cli-windows-x64/$version",
-                    "regex": "sha512-$base64"
-                }
+                "url": "https://opencode.ai/files/bin/$version/opencode-windows-x64.zip"
             },
             "arm64": {
-                "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/-/cli-windows-arm64-$version.tgz",
-                "hash": {
-                    "url": "https://registry.npmjs.org/@opencode/cli-windows-arm64/$version",
-                    "regex": "sha512-$base64"
-                }
+                "url": "https://opencode.ai/files/bin/$version/opencode-windows-arm64.zip"
             }
+        },
+        "hash": {
+            "url": "https://opencode.ai/update/api/latest/cli/opencode",
+            "jsonpath": "$.metadata.files['$basename'].sha256"
         }
     }
 }
